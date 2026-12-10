@@ -93,7 +93,7 @@ export default function Hero() {
             </a>
             
             <a 
-              href="https://wa.me/6281234567890" 
+              href="https://wa.me/6285156101598" 
               target="_blank" 
               rel="noopener noreferrer" 
               className="w-10 h-10 flex items-center justify-center rounded-full border border-[#64ffda] text-[#64ffda] hover:bg-[#64ffda] hover:text-[#0a0a0f] transition-all"
